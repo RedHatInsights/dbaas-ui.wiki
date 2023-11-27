@@ -18,7 +18,7 @@ Open your browser at https://stage.foo.redhat.com:1337/application-services/trus
 
 ## How branches define the environment where this PR will be applied?
 We currently have 4 branches:
-- master => https://console.stage.redhat.com/preview/application-services/trusted-content (it does not work though)
+- master => https://console.stage.redhat.com/preview/application-services/trusted-content
 - master-stable => https://console.stage.redhat.com/application-services/trusted-content
 - prod-beta => https://console.redhat.com/beta/application-services/trusted-content
 - prod-stable => https://console.redhat.com/application-services/trusted-content
